@@ -2,7 +2,7 @@
   "schema": 1,
   "policy": "stem-separator-v1",
   "registry_schema": 4,
-  "generated_at": "2026-10-27",
+  "generated_at": "2026-12-12",
   "promoted": [
     "vocals",
     "instrumental",
@@ -4111,16 +4111,16 @@
       "promoted": false,
       "available": true,
       "recommendation": {
-        "model": "gilliaan-bowed-strings-duality",
-        "model_name": "BS RoFormer Bowed Strings Duality",
-        "preferred_model": "gilliaan-bowed-strings-duality",
+        "model": "gilliaan-bowed-strings-v2",
+        "model_name": "BS RoFormer Bowed Strings V2",
+        "preferred_model": "gilliaan-bowed-strings-v2",
         "policy": "ordinal-quality-v1",
         "used_fallback": false
       },
       "backends": [
         {
           "id": "audio_separator",
-          "reference": "bs_bowed_str_gilliaaan.ckpt",
+          "reference": "bs_bowed_str2_gilliaaan.ckpt",
           "state": "validated",
           "validated": true,
           "smoke_validated": true,
@@ -4138,14 +4138,14 @@
           ],
           "artifacts": [
             {
-              "name": "bs_bowed_str_gilliaaan.ckpt",
-              "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/8e2b6945d510001642bb18bb1d209f661fc5b7b0/bs_roformer/bs_bowed_str_gilliaaan.ckpt",
-              "sha256": "282fabc28fb106edcc5e5e8383ea36559602fe53d0c406c736e08f58d66710fc"
+              "name": "bs_bowed_str2_gilliaaan.ckpt",
+              "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/030a01aa951b3908ed6b01b2e507c17953300c2d/bs_roformer/bs_bowed_str2_gilliaaan.ckpt",
+              "sha256": "e49feede4125404930ea4dd2cd634b8a5850cc9e24dc0565a01ccac466a5bbff"
             },
             {
-              "name": "bs_bowed_str_gilliaaan_config.yaml",
-              "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/8e2b6945d510001642bb18bb1d209f661fc5b7b0/bs_roformer/bs_bowed_str_gilliaaan_config.yaml",
-              "sha256": "abd85b92f52a8a46d894eef35fa651f239a21851d637ec0a7bcf86a3596537ca"
+              "name": "bs_bowed_str2_gilliaaan_config.yaml",
+              "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/030a01aa951b3908ed6b01b2e507c17953300c2d/bs_roformer/bs_bowed_str2_gilliaaan_config.yaml",
+              "sha256": "f32c4491984d6d3656cb078626758bef30ed0367e0d19c50d96392812a6eca74"
             }
           ],
           "catalog_snapshot": null
@@ -4153,9 +4153,49 @@
       ],
       "candidates": [
         {
+          "model": "gilliaan-bowed-strings-v2",
+          "model_name": "BS RoFormer Bowed Strings V2",
+          "specialty": "recommended",
+          "ready": true,
+          "backends": [
+            {
+              "id": "audio_separator",
+              "reference": "bs_bowed_str2_gilliaaan.ckpt",
+              "state": "validated",
+              "validated": true,
+              "smoke_validated": true,
+              "installable": true,
+              "install_mode": "artifacts",
+              "candidate": true,
+              "ready": true,
+              "stable": true,
+              "outputs": [
+                {
+                  "runtime_key": "strings",
+                  "capability": "bowed_strings",
+                  "label": "Bowed strings"
+                }
+              ],
+              "artifacts": [
+                {
+                  "name": "bs_bowed_str2_gilliaaan.ckpt",
+                  "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/030a01aa951b3908ed6b01b2e507c17953300c2d/bs_roformer/bs_bowed_str2_gilliaaan.ckpt",
+                  "sha256": "e49feede4125404930ea4dd2cd634b8a5850cc9e24dc0565a01ccac466a5bbff"
+                },
+                {
+                  "name": "bs_bowed_str2_gilliaaan_config.yaml",
+                  "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/030a01aa951b3908ed6b01b2e507c17953300c2d/bs_roformer/bs_bowed_str2_gilliaaan_config.yaml",
+                  "sha256": "f32c4491984d6d3656cb078626758bef30ed0367e0d19c50d96392812a6eca74"
+                }
+              ],
+              "catalog_snapshot": null
+            }
+          ]
+        },
+        {
           "model": "gilliaan-bowed-strings-duality",
           "model_name": "BS RoFormer Bowed Strings Duality",
-          "specialty": "recommended",
+          "specialty": "validated_runtime_fallback",
           "ready": true,
           "backends": [
             {
@@ -5270,6 +5310,46 @@
                 }
               ],
               "catalog_snapshot": "mvsepless-catalogue-2026-08-16"
+            }
+          ]
+        },
+        {
+          "model": "jotapemj-trombone-v1",
+          "model_name": "BS-RoFormer Trombone (ViperX) v1",
+          "specialty": "trombone_sections",
+          "ready": true,
+          "backends": [
+            {
+              "id": "audio_separator",
+              "reference": "bs_roformer_trombone_viperx_v1.ckpt",
+              "state": "validated",
+              "validated": true,
+              "smoke_validated": true,
+              "installable": true,
+              "install_mode": "artifacts",
+              "candidate": true,
+              "ready": true,
+              "stable": true,
+              "outputs": [
+                {
+                  "runtime_key": "trombone",
+                  "capability": "trombone",
+                  "label": "Trombone"
+                }
+              ],
+              "artifacts": [
+                {
+                  "name": "bs_roformer_trombone_viperx_v1.ckpt",
+                  "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.ckpt",
+                  "sha256": "cdd79dcf44f9ce4bfb6c7c56fb48b71fa72d6cc2a3689c7f3c1aceff392f197d"
+                },
+                {
+                  "name": "bs_roformer_trombone_viperx_v1.yaml",
+                  "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.yaml",
+                  "sha256": "38804eab759bc8926fc02657b7cf7927d1546baeabf18cdcb4c8187fc33f7939"
+                }
+              ],
+              "catalog_snapshot": null
             }
           ]
         }
@@ -7536,6 +7616,64 @@
         }
       }
     },
+    "gilliaan-bowed-strings-v2": {
+      "name": "BS RoFormer Bowed Strings V2",
+      "architecture": "bs_roformer",
+      "status": "specialist",
+      "availability": {
+        "state": "public_weights",
+        "license": "CC-BY-NC-SA-4.0",
+        "repository": "https://huggingface.co/noblebarkrr/mvsepless_resources",
+        "revision": "030a01aa951b3908ed6b01b2e507c17953300c2d",
+        "artifacts": [
+          {
+            "name": "bs_bowed_str2_gilliaaan.ckpt",
+            "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/030a01aa951b3908ed6b01b2e507c17953300c2d/bs_roformer/bs_bowed_str2_gilliaaan.ckpt",
+            "sha256": "e49feede4125404930ea4dd2cd634b8a5850cc9e24dc0565a01ccac466a5bbff"
+          },
+          {
+            "name": "bs_bowed_str2_gilliaaan_config.yaml",
+            "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/030a01aa951b3908ed6b01b2e507c17953300c2d/bs_roformer/bs_bowed_str2_gilliaaan_config.yaml",
+            "sha256": "f32c4491984d6d3656cb078626758bef30ed0367e0d19c50d96392812a6eca74"
+          }
+        ]
+      },
+      "backends": {
+        "audio_separator": {
+          "state": "validated",
+          "validated": true,
+          "model_filename": "bs_bowed_str2_gilliaaan.ckpt",
+          "artifact_names": [
+            "bs_bowed_str2_gilliaaan.ckpt",
+            "bs_bowed_str2_gilliaaan_config.yaml"
+          ],
+          "outputs": [
+            {
+              "runtime_key": "strings",
+              "capability": "bowed_strings",
+              "label": "Bowed strings"
+            },
+            {
+              "runtime_key": "other",
+              "capability": "other",
+              "label": "Other"
+            }
+          ],
+          "artifacts": [
+            {
+              "name": "bs_bowed_str2_gilliaaan.ckpt",
+              "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/030a01aa951b3908ed6b01b2e507c17953300c2d/bs_roformer/bs_bowed_str2_gilliaaan.ckpt",
+              "sha256": "e49feede4125404930ea4dd2cd634b8a5850cc9e24dc0565a01ccac466a5bbff"
+            },
+            {
+              "name": "bs_bowed_str2_gilliaaan_config.yaml",
+              "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/030a01aa951b3908ed6b01b2e507c17953300c2d/bs_roformer/bs_bowed_str2_gilliaaan_config.yaml",
+              "sha256": "f32c4491984d6d3656cb078626758bef30ed0367e0d19c50d96392812a6eca74"
+            }
+          ]
+        }
+      }
+    },
     "gilliaan-centerwide-v3": {
       "name": "MelBand RoFormer CenterWide V3",
       "architecture": "mel_band_roformer",
@@ -7907,6 +8045,64 @@
               "name": "mdx23c_drumsep_6stem_aufr33_jarredou_config.yaml",
               "url": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/52b829140b03681784e03764600ca7f46d85fa86/mdx23c/mdx23c_drumsep_6stem_aufr33_jarredou_config.yaml",
               "sha256": "bd6f471e3bfdd81ef9d9cd9f57a86e3d5e11b8941a5951db8a3c8585a6b4cfc1"
+            }
+          ]
+        }
+      }
+    },
+    "jotapemj-trombone-v1": {
+      "name": "BS-RoFormer Trombone (ViperX) v1",
+      "architecture": "bs_roformer",
+      "status": "specialist",
+      "availability": {
+        "state": "public_weights",
+        "license": "MIT",
+        "repository": "https://huggingface.co/Jotapemj/bs-roformer-trombone",
+        "revision": "b4e69ace31d85a9837cba1d20081d97d2d8dc8e6",
+        "artifacts": [
+          {
+            "name": "bs_roformer_trombone_viperx_v1.ckpt",
+            "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.ckpt",
+            "sha256": "cdd79dcf44f9ce4bfb6c7c56fb48b71fa72d6cc2a3689c7f3c1aceff392f197d"
+          },
+          {
+            "name": "bs_roformer_trombone_viperx_v1.yaml",
+            "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.yaml",
+            "sha256": "38804eab759bc8926fc02657b7cf7927d1546baeabf18cdcb4c8187fc33f7939"
+          }
+        ]
+      },
+      "backends": {
+        "audio_separator": {
+          "state": "validated",
+          "validated": true,
+          "model_filename": "bs_roformer_trombone_viperx_v1.ckpt",
+          "artifact_names": [
+            "bs_roformer_trombone_viperx_v1.ckpt",
+            "bs_roformer_trombone_viperx_v1.yaml"
+          ],
+          "outputs": [
+            {
+              "runtime_key": "trombone",
+              "capability": "trombone",
+              "label": "Trombone"
+            },
+            {
+              "runtime_key": "other",
+              "capability": "other",
+              "label": "Other"
+            }
+          ],
+          "artifacts": [
+            {
+              "name": "bs_roformer_trombone_viperx_v1.ckpt",
+              "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.ckpt",
+              "sha256": "cdd79dcf44f9ce4bfb6c7c56fb48b71fa72d6cc2a3689c7f3c1aceff392f197d"
+            },
+            {
+              "name": "bs_roformer_trombone_viperx_v1.yaml",
+              "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.yaml",
+              "sha256": "38804eab759bc8926fc02657b7cf7927d1546baeabf18cdcb4c8187fc33f7939"
             }
           ]
         }
