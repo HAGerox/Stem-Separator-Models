@@ -5232,21 +5232,21 @@
       "promoted": false,
       "available": true,
       "recommendation": {
-        "model": "mvsep-mega-single-trombone",
-        "model_name": "MVSep Mega single-stem: Trombone",
-        "preferred_model": "mvsep-mega-single-trombone",
+        "model": "jotapemj-trombone-v1",
+        "model_name": "BS-RoFormer Trombone (ViperX) v1",
+        "preferred_model": "jotapemj-trombone-v1",
         "policy": "ordinal-quality-v1",
         "used_fallback": false
       },
       "backends": [
         {
           "id": "audio_separator",
-          "reference": "bs_mega_53stem_trombone_mvsep.ckpt",
+          "reference": "bs_roformer_trombone_viperx_v1.ckpt",
           "state": "validated",
           "validated": true,
           "smoke_validated": true,
           "installable": true,
-          "install_mode": "backend_catalog",
+          "install_mode": "artifacts",
           "candidate": true,
           "ready": true,
           "stable": true,
@@ -5259,64 +5259,24 @@
           ],
           "artifacts": [
             {
-              "name": "bs_mega_53stem_trombone_mvsep.ckpt",
-              "url": "https://huggingface.co/noblebarkrr/BS-Roformer-MVSep-Mega-53-stems/resolve/0677941f9cdfd891a6bc3336229244e197035327/v1/bs_mega_53stem_trombone_mvsep.ckpt",
-              "sha256": "f50d2e13e3e02cd74c3a5e084975d64a2a1f2090757c64495944a00823947f0d"
+              "name": "bs_roformer_trombone_viperx_v1.ckpt",
+              "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.ckpt",
+              "sha256": "cdd79dcf44f9ce4bfb6c7c56fb48b71fa72d6cc2a3689c7f3c1aceff392f197d"
             },
             {
-              "name": "bs_mega_53stem_trombone_mvsep_config.yaml",
-              "url": "https://huggingface.co/noblebarkrr/BS-Roformer-MVSep-Mega-53-stems/resolve/0677941f9cdfd891a6bc3336229244e197035327/v1/bs_mega_53stem_trombone_mvsep_config.yaml",
-              "sha256": "305d241c12a10ca5e8fdb3033cafef75bfb62722f15ae086b8ddf27139c3683e"
+              "name": "bs_roformer_trombone_viperx_v1.yaml",
+              "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.yaml",
+              "sha256": "38804eab759bc8926fc02657b7cf7927d1546baeabf18cdcb4c8187fc33f7939"
             }
           ],
-          "catalog_snapshot": "mvsepless-catalogue-2026-08-16"
+          "catalog_snapshot": null
         }
       ],
       "candidates": [
         {
-          "model": "mvsep-mega-single-trombone",
-          "model_name": "MVSep Mega single-stem: Trombone",
-          "specialty": "recommended",
-          "ready": true,
-          "backends": [
-            {
-              "id": "audio_separator",
-              "reference": "bs_mega_53stem_trombone_mvsep.ckpt",
-              "state": "validated",
-              "validated": true,
-              "smoke_validated": true,
-              "installable": true,
-              "install_mode": "backend_catalog",
-              "candidate": true,
-              "ready": true,
-              "stable": true,
-              "outputs": [
-                {
-                  "runtime_key": "trombone",
-                  "capability": "trombone",
-                  "label": "Trombone"
-                }
-              ],
-              "artifacts": [
-                {
-                  "name": "bs_mega_53stem_trombone_mvsep.ckpt",
-                  "url": "https://huggingface.co/noblebarkrr/BS-Roformer-MVSep-Mega-53-stems/resolve/0677941f9cdfd891a6bc3336229244e197035327/v1/bs_mega_53stem_trombone_mvsep.ckpt",
-                  "sha256": "f50d2e13e3e02cd74c3a5e084975d64a2a1f2090757c64495944a00823947f0d"
-                },
-                {
-                  "name": "bs_mega_53stem_trombone_mvsep_config.yaml",
-                  "url": "https://huggingface.co/noblebarkrr/BS-Roformer-MVSep-Mega-53-stems/resolve/0677941f9cdfd891a6bc3336229244e197035327/v1/bs_mega_53stem_trombone_mvsep_config.yaml",
-                  "sha256": "305d241c12a10ca5e8fdb3033cafef75bfb62722f15ae086b8ddf27139c3683e"
-                }
-              ],
-              "catalog_snapshot": "mvsepless-catalogue-2026-08-16"
-            }
-          ]
-        },
-        {
           "model": "jotapemj-trombone-v1",
           "model_name": "BS-RoFormer Trombone (ViperX) v1",
-          "specialty": "trombone_sections",
+          "specialty": "recommended",
           "ready": true,
           "backends": [
             {
@@ -5350,6 +5310,46 @@
                 }
               ],
               "catalog_snapshot": null
+            }
+          ]
+        },
+        {
+          "model": "mvsep-mega-single-trombone",
+          "model_name": "MVSep Mega single-stem: Trombone",
+          "specialty": "single_stem_fallback",
+          "ready": true,
+          "backends": [
+            {
+              "id": "audio_separator",
+              "reference": "bs_mega_53stem_trombone_mvsep.ckpt",
+              "state": "validated",
+              "validated": true,
+              "smoke_validated": true,
+              "installable": true,
+              "install_mode": "backend_catalog",
+              "candidate": true,
+              "ready": true,
+              "stable": true,
+              "outputs": [
+                {
+                  "runtime_key": "trombone",
+                  "capability": "trombone",
+                  "label": "Trombone"
+                }
+              ],
+              "artifacts": [
+                {
+                  "name": "bs_mega_53stem_trombone_mvsep.ckpt",
+                  "url": "https://huggingface.co/noblebarkrr/BS-Roformer-MVSep-Mega-53-stems/resolve/0677941f9cdfd891a6bc3336229244e197035327/v1/bs_mega_53stem_trombone_mvsep.ckpt",
+                  "sha256": "f50d2e13e3e02cd74c3a5e084975d64a2a1f2090757c64495944a00823947f0d"
+                },
+                {
+                  "name": "bs_mega_53stem_trombone_mvsep_config.yaml",
+                  "url": "https://huggingface.co/noblebarkrr/BS-Roformer-MVSep-Mega-53-stems/resolve/0677941f9cdfd891a6bc3336229244e197035327/v1/bs_mega_53stem_trombone_mvsep_config.yaml",
+                  "sha256": "305d241c12a10ca5e8fdb3033cafef75bfb62722f15ae086b8ddf27139c3683e"
+                }
+              ],
+              "catalog_snapshot": "mvsepless-catalogue-2026-08-16"
             }
           ]
         }

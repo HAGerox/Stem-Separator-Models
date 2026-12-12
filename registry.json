@@ -8630,11 +8630,11 @@
     },
     "trombone": {
       "policy": "ordinal-quality-v1",
-      "model": "mvsep-mega-single-trombone",
+      "model": "jotapemj-trombone-v1",
       "alternatives": [
         {
-          "model": "jotapemj-trombone-v1",
-          "specialty": "trombone_sections"
+          "model": "mvsep-mega-single-trombone",
+          "specialty": "single_stem_fallback"
         }
       ]
     },
