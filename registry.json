@@ -186,6 +186,59 @@
         "measured": "tier_1"
       }
     },
+    "deton24-google-doc-2026-12-12": {
+      "source": "https://docs.google.com/document/d/17fjNvJzj8ZGSer7c7OFe_CNfUKbAxEh_OBv94ZdRG5c/edit?usp=sharing",
+      "fetched_at": "2026-12-12",
+      "sha256": "cb4e824c6e0aa4b32b3fae28f62a6f9c353a5340f1732357966d17ce5ae9167e",
+      "tiers": {
+        "qualitative": "tier_2",
+        "measured": "tier_2"
+      }
+    },
+    "mvsep-quality-checker-2026-12-12": {
+      "source": "https://mvsep.com/quality_checker/",
+      "fetched_at": "2026-12-12",
+      "sha256": "c082f1e9e9ad75b1b5d4f2f8dcc2db96f9089714ab1c784214fb9e7c8e8efac0",
+      "tiers": {
+        "measured": "tier_1"
+      }
+    },
+    "python-audio-separator-catalogue-2026-12-12": {
+      "source": "https://raw.githubusercontent.com/nomadkaraoke/python-audio-separator/3f93d6c8751347da3e1d8a2e63897cc18fb8a636/audio_separator/models-scores.json",
+      "fetched_at": "2026-12-12",
+      "sha256": "aa33a06cb8a583ee053a73bf47065690817fde6cd2c83c57b6f9f543da0dcc2a"
+    },
+    "pymss-catalogue-2026-12-12": {
+      "source": "https://raw.githubusercontent.com/pymss-project/pymss/4a26427ba3388cc4b60448341f5d807abad28f48/pymss/resources/model_catalog.json",
+      "fetched_at": "2026-12-12",
+      "sha256": "66fdc572b8169977026e1cc16ee9214d8ffc7e3af06a56d3d3cd41d6f7a20511"
+    },
+    "mvsepless-catalogue-2026-12-12": {
+      "source": "https://huggingface.co/noblebarkrr/mvsepless_resources/resolve/426e5313ae90bec5840bbe9930217dee1235e36b/models.json",
+      "fetched_at": "2026-12-12",
+      "sha256": "4033a06cdf782b9429764db420a4e6309a3ad3882e0819c0cb181c8c1ddcb4bc"
+    },
+    "zfturbo-releases-2026-12-12": {
+      "source": "https://api.github.com/repos/ZFTurbo/Music-Source-Separation-Training/releases",
+      "fetched_at": "2026-12-12",
+      "sha256": "2e0d681330b2f576ed7b74a0dbc73a48935d82d71c0c91ae8c195d70f94de02d"
+    },
+    "mvsep-entry-11439-2026-12-12": {
+      "source": "https://mvsep.com/quality_checker/entry/11439",
+      "fetched_at": "2026-12-12",
+      "sha256": "525a10114c18ab0661fde09443c585ef4b248866c85ce9b5c8652edcd724c512",
+      "tiers": {
+        "measured": "tier_1"
+      }
+    },
+    "mvsep-entry-11279-2026-12-12": {
+      "source": "https://mvsep.com/quality_checker/entry/11279",
+      "fetched_at": "2026-12-12",
+      "sha256": "83faa9df084a1bbfd566b909555bd74e9f8a657ab2a5c414c690d6279e8d6eff",
+      "tiers": {
+        "measured": "tier_1"
+      }
+    },
     "jotapemj-trombone-v1-2026-12-12": {
       "source": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/README.md",
       "fetched_at": "2026-12-12",
@@ -423,6 +476,20 @@
       "source": "https://mvsep.com/quality_checker/entry/10837",
       "dataset": "https://mvsep.com/storage/public/multisong_dataset.zip"
     },
+    "mvsep-submission-11439-v1": {
+      "name": "MVSep submission 11439 (source-specific protocol)",
+      "version": 1,
+      "standardized": false,
+      "source": "https://mvsep.com/quality_checker/entry/11439",
+      "dataset": "https://mvsep.com/storage/public/multisong_dataset.zip"
+    },
+    "mvsep-submission-11279-v1": {
+      "name": "MVSep submission 11279 (source-specific protocol)",
+      "version": 1,
+      "standardized": false,
+      "source": "https://mvsep.com/quality_checker/entry/11279",
+      "dataset": "https://mvsep.com/storage/public/multisong_dataset.zip"
+    },
     "jotapemj-trombone-v1": {
       "name": "Jotapemj trombone evaluation, 11 held-out songs (non-studio references)",
       "version": 1,
@@ -559,11 +626,50 @@
           "config": {
             "chunk_size": 573300
           }
+        },
+        {
+          "suite": "mvsep-submission-11439-v1",
+          "stem": "instrumental",
+          "values": {
+            "sdr_db": 17.5173,
+            "si_sdr_db": 17.4199,
+            "l1_freq": 40.1008,
+            "log_wmse": 14.2537,
+            "aura_stft": 16.6241,
+            "aura_mrstft": 22.0408,
+            "mvsep_bleedless": 42.0748,
+            "mvsep_fullness": 33.4233
+          },
+          "source": "https://mvsep.com/quality_checker/entry/11439",
+          "config": {
+            "chunk_size": 573300,
+            "overlap": 2
+          }
+        },
+        {
+          "suite": "mvsep-submission-11439-v1",
+          "stem": "vocals",
+          "values": {
+            "sdr_db": 11.3607,
+            "si_sdr_db": 10.9739,
+            "l1_freq": 40.2858,
+            "log_wmse": 14.3837,
+            "aura_stft": 11.612,
+            "aura_mrstft": 15.4629,
+            "mvsep_bleedless": 29.777,
+            "mvsep_fullness": 22.8171
+          },
+          "source": "https://mvsep.com/quality_checker/entry/11439",
+          "config": {
+            "chunk_size": 573300,
+            "overlap": 2
+          }
         }
       ],
       "sources": [
         "https://docs.google.com/document/d/17fjNvJzj8ZGSer7c7OFe_CNfUKbAxEh_OBv94ZdRG5c/edit?usp=sharing",
-        "https://huggingface.co/becruily/mel-band-roformer-deux"
+        "https://huggingface.co/becruily/mel-band-roformer-deux",
+        "https://mvsep.com/quality_checker/entry/11439"
       ],
       "released_at": "2025-12-29"
     },
@@ -2414,13 +2520,119 @@
             "other": "guitar + piano + other",
             "instrumental": "mixture - vocals"
           }
+        },
+        {
+          "suite": "mvsep-submission-11279-v1",
+          "stem": "instrumental",
+          "values": {
+            "sdr_db": 17.5292,
+            "si_sdr_db": 17.4331,
+            "l1_freq": 39.4391,
+            "log_wmse": 14.2454,
+            "aura_stft": 12.5115,
+            "aura_mrstft": 15.6084,
+            "mvsep_bleedless": 48.1341,
+            "mvsep_fullness": 26.1083
+          },
+          "source": "https://mvsep.com/quality_checker/entry/11279",
+          "config": {
+            "overlap": 8,
+            "instrumental": "mixture - vocals",
+            "other": "residual",
+            "input": "full mix"
+          }
+        },
+        {
+          "suite": "mvsep-submission-11279-v1",
+          "stem": "vocals",
+          "values": {
+            "sdr_db": 11.2217,
+            "si_sdr_db": 10.7862,
+            "l1_freq": 38.918,
+            "log_wmse": 14.2454,
+            "aura_stft": 8.5928,
+            "aura_mrstft": 10.4376,
+            "mvsep_bleedless": 37.2949,
+            "mvsep_fullness": 16.3137
+          },
+          "source": "https://mvsep.com/quality_checker/entry/11279",
+          "config": {
+            "overlap": 8,
+            "instrumental": "mixture - vocals",
+            "other": "residual",
+            "input": "full mix"
+          }
+        },
+        {
+          "suite": "mvsep-submission-11279-v1",
+          "stem": "bass",
+          "values": {
+            "sdr_db": 14.525,
+            "si_sdr_db": 13.8875,
+            "l1_freq": 59.8668,
+            "log_wmse": 18.8393,
+            "aura_stft": 5.1769,
+            "aura_mrstft": 4.2044,
+            "mvsep_bleedless": 37.9192,
+            "mvsep_fullness": 19.7818
+          },
+          "source": "https://mvsep.com/quality_checker/entry/11279",
+          "config": {
+            "overlap": 8,
+            "instrumental": "mixture - vocals",
+            "other": "residual",
+            "input": "full mix"
+          }
+        },
+        {
+          "suite": "mvsep-submission-11279-v1",
+          "stem": "drums",
+          "values": {
+            "sdr_db": 13.9971,
+            "si_sdr_db": 13.5636,
+            "l1_freq": 41.971,
+            "log_wmse": 17.0485,
+            "aura_stft": 7.212,
+            "aura_mrstft": 6.5536,
+            "mvsep_bleedless": 43.5438,
+            "mvsep_fullness": 14.2748
+          },
+          "source": "https://mvsep.com/quality_checker/entry/11279",
+          "config": {
+            "overlap": 8,
+            "instrumental": "mixture - vocals",
+            "other": "residual",
+            "input": "full mix"
+          }
+        },
+        {
+          "suite": "mvsep-submission-11279-v1",
+          "stem": "other",
+          "values": {
+            "sdr_db": 8.6663,
+            "si_sdr_db": 7.9845,
+            "l1_freq": 37.3721,
+            "log_wmse": 13.2413,
+            "aura_stft": 6.4868,
+            "aura_mrstft": 9.4242,
+            "mvsep_bleedless": 23.1825,
+            "mvsep_fullness": 17.3004
+          },
+          "source": "https://mvsep.com/quality_checker/entry/11279",
+          "config": {
+            "overlap": 8,
+            "instrumental": "mixture - vocals",
+            "other": "residual",
+            "input": "full mix"
+          }
         }
       ],
       "sources": [
         "https://docs.google.com/document/d/17fjNvJzj8ZGSer7c7OFe_CNfUKbAxEh_OBv94ZdRG5c/edit?usp=sharing",
         "https://huggingface.co/noblebarkrr/mvsepless_resources",
         "https://github.com/openmirlab/bs-roformer-infer/issues/3#issuecomment-5986741133",
-        "https://mvsep.com/quality_checker/entry/10847"
+        "https://mvsep.com/quality_checker/entry/10847",
+        "https://mvsep.com/quality_checker/entry/11279"
       ],
       "decompositions": {
         "general_music_6": {
@@ -8009,8 +8221,12 @@
     },
     "bowed_strings": {
       "policy": "ordinal-quality-v1",
-      "model": "gilliaan-bowed-strings-duality",
+      "model": "gilliaan-bowed-strings-v2",
       "alternatives": [
+        {
+          "model": "gilliaan-bowed-strings-duality",
+          "specialty": "validated_runtime_fallback"
+        },
         {
           "model": "mvsep-mega-single-bowed-strings",
           "specialty": "single_stem_fallback"

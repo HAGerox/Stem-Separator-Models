@@ -1,0 +1,1833 @@
+{
+  "reviewed_at": "2026-12-12",
+  "coverage": "Visible MVSep queue submissions after the prior cutoff 10989 through 11465 at fetch time. Deleted and private submissions are outside this view.",
+  "candidates": [
+    {
+      "id": 11465,
+      "date": "2026-12-11 16:46:28",
+      "name": "Leap Xe + SubRoformer Base, adaptive vocal blend v1",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11465",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11464,
+      "date": "2026-12-11 00:04:51",
+      "name": "Mel-Band_Roformer_Karaoke Public Version",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11464",
+      "decision": "unverified_weights",
+      "reason": "Cuerpo ep.3 described, no exact public checkpoint and configuration established."
+    },
+    {
+      "id": 11463,
+      "date": "2026-12-10 08:52:33",
+      "name": "scn2c",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11463",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11461,
+      "date": "2026-12-09 06:58:54",
+      "name": "leapxe_mp_ep13",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11461",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11460,
+      "date": "2026-12-09 06:55:58",
+      "name": "leapxe_mp_ep13",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11460",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11459,
+      "date": "2026-12-09 06:53:04",
+      "name": "leapxe_mp_ep4",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11459",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11458,
+      "date": "2026-12-09 06:50:06",
+      "name": "leapxe_original",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11458",
+      "decision": "ambiguous_identity",
+      "reason": "Title says original but the description identifies a magnitude and phase fine-tune."
+    },
+    {
+      "id": 11457,
+      "date": "2026-12-09 02:17:10",
+      "name": "c640e6ffff73",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11457",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11456,
+      "date": "2026-12-09 01:27:18",
+      "name": "0ffacefe7d57",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11456",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11455,
+      "date": "2026-12-09 01:19:59",
+      "name": "d3753fa14c06",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11455",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11454,
+      "date": "2026-12-09 01:14:09",
+      "name": "e91319dd999e",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11454",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11453,
+      "date": "2026-12-08 15:40:37",
+      "name": "Tiramisu (4 stem)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11453",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11452,
+      "date": "2026-12-08 15:40:36",
+      "name": "Tiramisu (Research preview)",
+      "suite": "MUSDB18 (Test)",
+      "source": "https://mvsep.com/quality_checker/entry/11452",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11451,
+      "date": "2026-12-07 20:39:33",
+      "name": "8 model ensemble - experimental (ugamii)",
+      "suite": "Synth",
+      "source": "https://mvsep.com/quality_checker/entry/11451",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11450,
+      "date": "2026-12-07 18:55:15",
+      "name": "deux magphase w1.0 ep12",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11450",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11449,
+      "date": "2026-12-07 16:36:00",
+      "name": "2530b60bfa42",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11449",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11448,
+      "date": "2026-12-07 16:16:23",
+      "name": "53fe731e3ea5",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11448",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11447,
+      "date": "2026-12-07 10:48:18",
+      "name": "HS-Roformer",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11447",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11446,
+      "date": "2026-12-07 09:36:00",
+      "name": "369e0f0f03b9",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11446",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11445,
+      "date": "2026-12-07 09:24:24",
+      "name": "9f11679333b4",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11445",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11441,
+      "date": "2026-12-07 00:12:46",
+      "name": "deux samesong ep0",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11441",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11440,
+      "date": "2026-12-07 00:08:05",
+      "name": "deux magphase ep1",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11440",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11439,
+      "date": "2026-12-06 23:53:48",
+      "name": "deux original (control)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11439",
+      "decision": "evidence_recorded",
+      "reason": "Source-specific Multisong protocol retained separately in the registry."
+    },
+    {
+      "id": 11438,
+      "date": "2026-12-06 20:57:15",
+      "name": "Phase corrected Ensemble",
+      "suite": "Super Resolution Checker for Music",
+      "source": "https://mvsep.com/quality_checker/entry/11438",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11437,
+      "date": "2026-12-06 20:33:19",
+      "name": "8 model ensemble - experimental (ugamii)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11437",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11434,
+      "date": "2026-12-06 14:58:20",
+      "name": "cf01050e4fb0",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11434",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11433,
+      "date": "2026-12-06 14:44:33",
+      "name": "33df05149f97",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11433",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11432,
+      "date": "2026-12-06 13:56:01",
+      "name": "disband.io",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11432",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11431,
+      "date": "2026-12-06 08:20:41",
+      "name": "e76e3f7a7c99",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11431",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11430,
+      "date": "2026-12-06 08:04:52",
+      "name": "b5fec620fb5d",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11430",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11429,
+      "date": "2026-12-06 07:36:15",
+      "name": "83e39c8e52d1",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11429",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11427,
+      "date": "2026-12-05 20:55:43",
+      "name": "8 model ensemble - experimental (ugamii)",
+      "suite": "Synth",
+      "source": "https://mvsep.com/quality_checker/entry/11427",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11426,
+      "date": "2026-12-05 17:50:49",
+      "name": "SharpUnClip Unlimit (amount 150%)",
+      "suite": "Delimit",
+      "source": "https://mvsep.com/quality_checker/entry/11426",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11425,
+      "date": "2026-12-05 17:28:25",
+      "name": "BetterDeclipper (soft, normal)",
+      "suite": "Delimit",
+      "source": "https://mvsep.com/quality_checker/entry/11425",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11424,
+      "date": "2026-12-05 16:35:28",
+      "name": "Delimit by Becruily",
+      "suite": "Delimit",
+      "source": "https://mvsep.com/quality_checker/entry/11424",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11423,
+      "date": "2026-12-05 16:09:11",
+      "name": "Mixture (unprocessed baseline)",
+      "suite": "Delimit",
+      "source": "https://mvsep.com/quality_checker/entry/11423",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11422,
+      "date": "2026-12-05 13:54:26",
+      "name": "AE VocSep Phase 3 (Neural ERB Meta-Blender, 8-Model Public Ensemble)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11422",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11421,
+      "date": "2026-12-05 13:34:01",
+      "name": "disband.io",
+      "suite": "Piano",
+      "source": "https://mvsep.com/quality_checker/entry/11421",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11420,
+      "date": "2026-12-05 13:25:10",
+      "name": "disband.io",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11420",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11416,
+      "date": "2026-12-05 07:10:34",
+      "name": "893726d28b53",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11416",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11415,
+      "date": "2026-12-05 06:45:53",
+      "name": "47216cb775a2",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11415",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11412,
+      "date": "2026-12-04 00:45:10",
+      "name": "3411ff2697ce",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11412",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11411,
+      "date": "2026-12-03 19:20:10",
+      "name": "AE VocSep Phase 1 (4-Band 9-Model Public Ensemble)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11411",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11410,
+      "date": "2026-12-03 04:58:56",
+      "name": "Nightglass v2",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11410",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11409,
+      "date": "2026-12-01 23:28:08",
+      "name": "50men 1fpspermen",
+      "suite": "Synth Vocals 2026",
+      "source": "https://mvsep.com/quality_checker/entry/11409",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11407,
+      "date": "2026-11-30 21:06:59",
+      "name": "Mel-RoFormer S baseline (26M, matched) - ergo",
+      "suite": "Synth Vocals 2026",
+      "source": "https://mvsep.com/quality_checker/entry/11407",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11406,
+      "date": "2026-11-30 20:44:57",
+      "name": "DR-RoFormer S proxy (15M) - ergo",
+      "suite": "Synth Vocals 2026",
+      "source": "https://mvsep.com/quality_checker/entry/11406",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11405,
+      "date": "2026-11-30 20:14:07",
+      "name": "Mel-RoFormer S baseline (26M, matched) - ergo",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11405",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11404,
+      "date": "2026-11-30 19:18:29",
+      "name": "DR-RoFormer S proxy (15M) - ergo",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11404",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11403,
+      "date": "2026-11-30 14:20:31",
+      "name": "10f763c80bef",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11403",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11402,
+      "date": "2026-11-30 14:09:01",
+      "name": "8ebd9ca642f6",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11402",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11401,
+      "date": "2026-11-30 14:01:10",
+      "name": "819309965564",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11401",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11400,
+      "date": "2026-11-30 10:21:30",
+      "name": "74ab235b0204",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11400",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11399,
+      "date": "2026-11-30 10:12:47",
+      "name": "26e220dbbcd1",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11399",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11398,
+      "date": "2026-11-30 10:00:28",
+      "name": "e5de665113d1",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11398",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11397,
+      "date": "2026-11-30 09:59:34",
+      "name": "c1045c69843f",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11397",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11395,
+      "date": "2026-11-30 06:12:42",
+      "name": "scn88",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11395",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11394,
+      "date": "2026-11-30 06:04:10",
+      "name": "scn88",
+      "suite": "Piano",
+      "source": "https://mvsep.com/quality_checker/entry/11394",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11393,
+      "date": "2026-11-30 06:02:57",
+      "name": "scn88",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11393",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11389,
+      "date": "2026-11-29 18:47:37",
+      "name": "bs roformer rust test",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11389",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11388,
+      "date": "2026-11-29 18:25:04",
+      "name": "BS 124 + Sub + Mel (2025.12)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11388",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11387,
+      "date": "2026-11-29 17:52:45",
+      "name": "Mel-Band RoFormer (2025.12)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11387",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11386,
+      "date": "2026-11-29 17:14:19",
+      "name": "SCNet Roformer (MUSDB18 & MoisesDB)",
+      "suite": "MUSDB18 (Test)",
+      "source": "https://mvsep.com/quality_checker/entry/11386",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11385,
+      "date": "2026-11-29 16:14:05",
+      "name": "SCNet Roformer (MUSDB18 Only)",
+      "suite": "MUSDB18 (Test)",
+      "source": "https://mvsep.com/quality_checker/entry/11385",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11384,
+      "date": "2026-11-29 15:48:44",
+      "name": "SCNet Roformer (MUSDB18 & MoisesDB)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11384",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11383,
+      "date": "2026-11-29 15:34:02",
+      "name": "SCNet Roformer (MUSDB18 Only)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11383",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11382,
+      "date": "2026-11-29 14:10:54",
+      "name": "28f8f202a928",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11382",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11381,
+      "date": "2026-11-29 13:59:37",
+      "name": "8e022cb889a0",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11381",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11380,
+      "date": "2026-11-29 13:12:05",
+      "name": "b562c6890ac6",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11380",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11378,
+      "date": "2026-11-28 22:31:07",
+      "name": "Stillwater",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11378",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11377,
+      "date": "2026-11-28 21:31:28",
+      "name": "Nightglass",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11377",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11376,
+      "date": "2026-11-28 19:21:00",
+      "name": "Afterimage",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11376",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11375,
+      "date": "2026-11-28 15:57:51",
+      "name": "SD3 DrumSep Reconstruction",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11375",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11374,
+      "date": "2026-11-28 06:02:57",
+      "name": "6fb0ed666dce",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11374",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11373,
+      "date": "2026-11-28 05:37:59",
+      "name": "Three-Model DrumSep Ensemble",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11373",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11372,
+      "date": "2026-11-28 04:08:07",
+      "name": "b9456a10d84d",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11372",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11371,
+      "date": "2026-11-28 03:54:30",
+      "name": "0b44f5ec7797",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11371",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11370,
+      "date": "2026-11-26 16:16:51",
+      "name": "guitar-distill MSST full-context",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11370",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11369,
+      "date": "2026-11-26 14:50:04",
+      "name": "5lay the 5pider",
+      "suite": "Synth",
+      "source": "https://mvsep.com/quality_checker/entry/11369",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11368,
+      "date": "2026-11-26 09:33:33",
+      "name": "1c8851c8ec2e",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11368",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11367,
+      "date": "2026-11-26 09:07:52",
+      "name": "23f8909abad0",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11367",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11366,
+      "date": "2026-11-26 02:25:35",
+      "name": "0024703ac28e",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11366",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11365,
+      "date": "2026-11-26 02:08:20",
+      "name": "9b6e34e649ae",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11365",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11364,
+      "date": "2026-11-25 10:27:43",
+      "name": "687df8c5f892",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11364",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11363,
+      "date": "2026-11-25 06:13:26",
+      "name": "h4shtonneo@speedofspamwitpowaofneohsquiere",
+      "suite": "Synth Vocals 2026",
+      "source": "https://mvsep.com/quality_checker/entry/11363",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11362,
+      "date": "2026-11-25 01:43:55",
+      "name": "200b50ab508d",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11362",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11361,
+      "date": "2026-11-24 22:40:10",
+      "name": "fd860beaa6a4",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11361",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11360,
+      "date": "2026-11-24 19:36:13",
+      "name": "d6ebf7153639",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11360",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11359,
+      "date": "2026-11-24 17:24:36",
+      "name": "h45h59am b33g sott.x",
+      "suite": "Super Resolution Checker for Music",
+      "source": "https://mvsep.com/quality_checker/entry/11359",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11358,
+      "date": "2026-11-24 14:41:04",
+      "name": "b0f2f24f83f7",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11358",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11357,
+      "date": "2026-11-24 14:24:15",
+      "name": "b57c9afaf193",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11357",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11356,
+      "date": "2026-11-24 13:31:20",
+      "name": "df29bebaceb0",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11356",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11355,
+      "date": "2026-11-24 11:27:52",
+      "name": "52d0977bd056",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11355",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11354,
+      "date": "2026-11-24 11:06:05",
+      "name": "59253670a8a4",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11354",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11353,
+      "date": "2026-11-24 08:37:22",
+      "name": "MVSep Karaoke 124 bands (High Fullness)",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11353",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11352,
+      "date": "2026-11-24 08:22:57",
+      "name": "a9074b261127",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11352",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11351,
+      "date": "2026-11-24 07:56:11",
+      "name": "f754e471cacc",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11351",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11345,
+      "date": "2026-11-23 07:52:31",
+      "name": "test1123",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11345",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11344,
+      "date": "2026-11-22 22:22:30",
+      "name": "93712ccdc1ce",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11344",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11342,
+      "date": "2026-11-22 19:58:21",
+      "name": "BS 124 HF + Sub HF (Average)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11342",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11340,
+      "date": "2026-11-22 15:45:43",
+      "name": "b0c9dfcb204f",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11340",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11339,
+      "date": "2026-11-21 21:31:52",
+      "name": "c492d3e91e1b",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11339",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11338,
+      "date": "2026-11-21 20:10:20",
+      "name": "d6826c808c6d",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11338",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11337,
+      "date": "2026-11-21 19:46:44",
+      "name": "885106c4b349",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11337",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11336,
+      "date": "2026-11-21 17:32:16",
+      "name": "c6db1484d475",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11336",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11335,
+      "date": "2026-11-21 16:44:16",
+      "name": "9c45e20ed9e6",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11335",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11334,
+      "date": "2026-11-21 15:46:07",
+      "name": "c4044a8d2bd1",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11334",
+      "decision": "ambiguous_identity",
+      "reason": "Opaque submission identifiers. No public release mapping established."
+    },
+    {
+      "id": 11333,
+      "date": "2026-11-21 09:18:07",
+      "name": "MVSep SubRoformer High Fullness (vocals, instrumental)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11333",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11332,
+      "date": "2026-11-21 09:17:32",
+      "name": "MVSep SubRoformer High Fullness (vocals, instrumental)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11332",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11330,
+      "date": "2026-11-20 20:02:04",
+      "name": "MVSep Ensemble (vocals, instrum) (2026.11.20)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11330",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11329,
+      "date": "2026-11-20 19:25:53",
+      "name": "MVSep SubRoformer (vocals, instrumental)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11329",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11327,
+      "date": "2026-11-19 04:16:04",
+      "name": "tf-frazer-ft-Suno-r007",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11327",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11300,
+      "date": "2026-11-19 02:01:13",
+      "name": "tf-frazer-wsp",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11300",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11298,
+      "date": "2026-11-18 12:40:18",
+      "name": "PhantomSplit | batchsize: 2 - overlap: 4 - tta: on",
+      "suite": "Phantom Center",
+      "source": "https://mvsep.com/quality_checker/entry/11298",
+      "decision": "unsupported",
+      "reason": "PhantomSplit requires the spatial head in Gilliaan CenterWide v4."
+    },
+    {
+      "id": 11296,
+      "date": "2026-11-18 11:58:22",
+      "name": "PhantomSplit | batchsize: 2 - overlap: 2 - tta: on",
+      "suite": "Phantom Center",
+      "source": "https://mvsep.com/quality_checker/entry/11296",
+      "decision": "unsupported",
+      "reason": "PhantomSplit requires the spatial head in Gilliaan CenterWide v4."
+    },
+    {
+      "id": 11295,
+      "date": "2026-11-18 11:38:24",
+      "name": "PhantomSplit | batchsize: 2 - overlap: 2 - tta: off",
+      "suite": "Phantom Center",
+      "source": "https://mvsep.com/quality_checker/entry/11295",
+      "decision": "unsupported",
+      "reason": "PhantomSplit requires the spatial head in Gilliaan CenterWide v4."
+    },
+    {
+      "id": 11293,
+      "date": "2026-11-18 03:54:42",
+      "name": "Satolep SW-MLX O4 TTA fp16 exact residual",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11293",
+      "decision": "different_runtime",
+      "reason": "Swift/MLX port with separately defined processing, no new Audio Separator checkpoint."
+    },
+    {
+      "id": 11292,
+      "date": "2026-11-18 03:43:30",
+      "name": "Satolep SW-MLX O4 fp16 exact residual",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11292",
+      "decision": "different_runtime",
+      "reason": "Swift/MLX port with separately defined processing, no new Audio Separator checkpoint."
+    },
+    {
+      "id": 11288,
+      "date": "2026-11-17 08:30:47",
+      "name": "tf-53stems-wind-single",
+      "suite": "Wind",
+      "source": "https://mvsep.com/quality_checker/entry/11288",
+      "decision": "ambiguous_identity",
+      "reason": "Wind family identified without enough detail to verify the checkpoint and configuration."
+    },
+    {
+      "id": 11280,
+      "date": "2026-11-17 04:32:07",
+      "name": "Music Stem Splitter test: SW on full mix + vocal blend",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11280",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11279,
+      "date": "2026-11-17 04:14:08",
+      "name": "Music Stem Splitter test: SW on full mix",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11279",
+      "decision": "evidence_recorded",
+      "reason": "Source-specific Multisong protocol retained separately in the registry."
+    },
+    {
+      "id": 11275,
+      "date": "2026-11-17 01:38:43",
+      "name": "Music Stem Splitter 1.29.1 (Best)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11275",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11274,
+      "date": "2026-11-17 01:12:35",
+      "name": "Yoshi C Music Stem Splitter 1.29.1 (Best)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11274",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11272,
+      "date": "2026-11-16 18:48:26",
+      "name": "AP-BWE",
+      "suite": "Super Resolution Checker for Music",
+      "source": "https://mvsep.com/quality_checker/entry/11272",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11271,
+      "date": "2026-11-16 08:20:06",
+      "name": "Reprod smoke Kim 2 tracks",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11271",
+      "decision": "failed",
+      "reason": "Processing failed on MVSep."
+    },
+    {
+      "id": 11269,
+      "date": "2026-11-16 02:47:55",
+      "name": "test1116",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11269",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11267,
+      "date": "2026-11-16 02:25:44",
+      "name": "scnpe",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11267",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11266,
+      "date": "2026-11-16 02:05:13",
+      "name": "scnpe",
+      "suite": "Piano",
+      "source": "https://mvsep.com/quality_checker/entry/11266",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11265,
+      "date": "2026-11-16 01:59:18",
+      "name": "scnpe",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11265",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11262,
+      "date": "2026-11-14 21:26:37",
+      "name": "Satolep SW-MLX O2 fp16 exact residual",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11262",
+      "decision": "different_runtime",
+      "reason": "Swift/MLX port with separately defined processing, no new Audio Separator checkpoint."
+    },
+    {
+      "id": 11261,
+      "date": "2026-11-14 21:20:04",
+      "name": "Satolep SW-MLX O2 fp16",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11261",
+      "decision": "different_runtime",
+      "reason": "Swift/MLX port with separately defined processing, no new Audio Separator checkpoint."
+    },
+    {
+      "id": 11256,
+      "date": "2026-11-14 08:23:15",
+      "name": "Satolep SW-MLX O4 TTA fp16 exact residual",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11256",
+      "decision": "different_runtime",
+      "reason": "Swift/MLX port with separately defined processing, no new Audio Separator checkpoint."
+    },
+    {
+      "id": 11255,
+      "date": "2026-11-14 08:21:41",
+      "name": "Satolep SW-MLX O4 fp16 exact residual",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11255",
+      "decision": "different_runtime",
+      "reason": "Swift/MLX port with separately defined processing, no new Audio Separator checkpoint."
+    },
+    {
+      "id": 11254,
+      "date": "2026-11-14 05:59:29",
+      "name": "Satolep SW-MLX O2 fp16 exact residual",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11254",
+      "decision": "different_runtime",
+      "reason": "Swift/MLX port with separately defined processing, no new Audio Separator checkpoint."
+    },
+    {
+      "id": 11253,
+      "date": "2026-11-14 05:37:45",
+      "name": "Satolep SW-MLX O2 exact residual",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11253",
+      "decision": "different_runtime",
+      "reason": "Swift/MLX port with separately defined processing, no new Audio Separator checkpoint."
+    },
+    {
+      "id": 11252,
+      "date": "2026-11-14 05:35:39",
+      "name": "Satolep SW-MLX O2",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11252",
+      "decision": "different_runtime",
+      "reason": "Swift/MLX port with separately defined processing, no new Audio Separator checkpoint."
+    },
+    {
+      "id": 11250,
+      "date": "2026-11-13 16:40:15",
+      "name": "Test 2stem",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11250",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11249,
+      "date": "2026-11-13 16:12:13",
+      "name": "Test 2stems",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11249",
+      "decision": "failed",
+      "reason": "Processing failed on MVSep."
+    },
+    {
+      "id": 11248,
+      "date": "2026-11-13 06:39:20",
+      "name": "test1113_2",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11248",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11241,
+      "date": "2026-11-12 05:55:19",
+      "name": "test1112",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11241",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11239,
+      "date": "2026-11-11 23:43:04",
+      "name": "[–]",
+      "suite": "Phantom Center",
+      "source": "https://mvsep.com/quality_checker/entry/11239",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11188,
+      "date": "2026-11-11 03:53:22",
+      "name": "test1111",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11188",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11165,
+      "date": "2026-11-10 13:07:15",
+      "name": "Sub RoFormer ft (44.1 khz)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11165",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11162,
+      "date": "2026-11-10 03:15:55",
+      "name": "MLSLABS WCJ V2",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11162",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11160,
+      "date": "2026-11-10 02:45:09",
+      "name": "tf-frazer-ft-agsci-exp21",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11160",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11159,
+      "date": "2026-11-10 01:47:10",
+      "name": "tf-frazer-ft-Modley-LRA",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11159",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11158,
+      "date": "2026-11-09 14:00:17",
+      "name": "2stems Test",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11158",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11157,
+      "date": "2026-11-09 11:04:55",
+      "name": "scn72b",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11157",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11156,
+      "date": "2026-11-09 09:49:18",
+      "name": "scn72b",
+      "suite": "Piano",
+      "source": "https://mvsep.com/quality_checker/entry/11156",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11155,
+      "date": "2026-11-09 09:44:49",
+      "name": "scn72b",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11155",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11150,
+      "date": "2026-11-08 22:13:57",
+      "name": "gabox karaoke inst",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11150",
+      "decision": "ambiguous_identity",
+      "reason": "Predates the 30 November Gabox listing. No matching file identity."
+    },
+    {
+      "id": 11149,
+      "date": "2026-11-08 21:58:04",
+      "name": "BS Roformer DrumSep (10 stems)",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11149",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11142,
+      "date": "2026-11-08 10:51:59",
+      "name": "SubRoformer base 4stem (fp16, MSST)",
+      "suite": "MUSDB18 (Test)",
+      "source": "https://mvsep.com/quality_checker/entry/11142",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11141,
+      "date": "2026-11-08 09:30:33",
+      "name": "SubRoformer base 4stem (fp16, MSST)",
+      "suite": "Synth Vocals 2026",
+      "source": "https://mvsep.com/quality_checker/entry/11141",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11137,
+      "date": "2026-11-07 23:31:33",
+      "name": "seven-model ensemble (ugamii)",
+      "suite": "Synth",
+      "source": "https://mvsep.com/quality_checker/entry/11137",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11136,
+      "date": "2026-11-07 23:31:31",
+      "name": "7 model ensemble (ugamii) + github link",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11136",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11127,
+      "date": "2026-11-07 03:05:05",
+      "name": "Logic Pro 13 - Drum Sep Model",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11127",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11126,
+      "date": "2026-11-06 17:30:21",
+      "name": "bsr-bs-d02",
+      "suite": "Strings",
+      "source": "https://mvsep.com/quality_checker/entry/11126",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11119,
+      "date": "2026-11-06 15:39:44",
+      "name": "Sub Roformer (4 stems) Fullness",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11119",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11118,
+      "date": "2026-11-06 15:39:43",
+      "name": "Sub Roformer (4 stems)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11118",
+      "decision": "unsupported",
+      "reason": "No pinned backend for this architecture. Hosted variants cannot inherit public model identities."
+    },
+    {
+      "id": 11114,
+      "date": "2026-11-06 14:30:54",
+      "name": "bsr-bs-ens05",
+      "suite": "Strings",
+      "source": "https://mvsep.com/quality_checker/entry/11114",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11102,
+      "date": "2026-11-06 06:33:13",
+      "name": "1106",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11102",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11101,
+      "date": "2026-11-06 03:23:22",
+      "name": "test1106",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11101",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11095,
+      "date": "2026-11-05 09:57:09",
+      "name": "tf-frazer-ft-shinka-gen12",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11095",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11094,
+      "date": "2026-11-05 03:32:17",
+      "name": "tf-frazer-ft-Suno-LRA",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11094",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11093,
+      "date": "2026-11-05 02:08:09",
+      "name": "test_speech_1105",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11093",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11092,
+      "date": "2026-11-05 00:57:54",
+      "name": "mdx23c_musdb_o0.75_mp3_320k, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11092",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11091,
+      "date": "2026-11-05 00:11:28",
+      "name": "mdx23c_vocals_o0.75_mp3_320k, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11091",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11089,
+      "date": "2026-11-04 14:50:55",
+      "name": "juz u2be moar moths tillit bii twanytwanysivinn",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11089",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11088,
+      "date": "2026-11-04 14:37:01",
+      "name": "Cubase 16 Pro (6 stem)",
+      "suite": "Piano",
+      "source": "https://mvsep.com/quality_checker/entry/11088",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11087,
+      "date": "2026-11-04 14:33:47",
+      "name": "Cubase 16 Pro (6 stem)",
+      "suite": "Guitar",
+      "source": "https://mvsep.com/quality_checker/entry/11087",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11086,
+      "date": "2026-11-04 14:24:47",
+      "name": "Cubase 16 Pro (6 stem)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11086",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11083,
+      "date": "2026-11-04 06:08:21",
+      "name": "Native Speech / Music / SFX Separation 20261104",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11083",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11082,
+      "date": "2026-11-04 04:46:44",
+      "name": "iZotope Photon 2027 (drumsep v1.3)",
+      "suite": "Drums Separation (5 stems)",
+      "source": "https://mvsep.com/quality_checker/entry/11082",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11080,
+      "date": "2026-11-03 15:44:02",
+      "name": "iZotope Photon 2027 (Music - 4 Stems Ultra v1.1)",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11080",
+      "decision": "service_or_application",
+      "reason": "No verified standalone public checkpoint and configuration for this result."
+    },
+    {
+      "id": 11079,
+      "date": "2026-11-03 13:35:57",
+      "name": "melband_kim_mp3320k_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11079",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11078,
+      "date": "2026-11-03 13:02:12",
+      "name": "melband_kim_mp3256k_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11078",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11077,
+      "date": "2026-11-03 12:53:56",
+      "name": "melband_kim_mp3160k_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11077",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11076,
+      "date": "2026-11-03 12:49:34",
+      "name": "melband_kim_aac192k_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11076",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11075,
+      "date": "2026-11-03 12:47:28",
+      "name": "melband_kim_aac256k_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11075",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11074,
+      "date": "2026-11-03 12:28:51",
+      "name": "melband_kim_aac160k_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11074",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11073,
+      "date": "2026-11-03 10:01:42",
+      "name": "melband_viperx_mp3_320k, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11073",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11072,
+      "date": "2026-11-03 10:00:44",
+      "name": "bs_roformer_viperx_mp3_320k, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11072",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11071,
+      "date": "2026-11-03 01:57:58",
+      "name": "npu 8295 V2",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11071",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11070,
+      "date": "2026-11-03 01:04:35",
+      "name": "small_v3_e2000_mp3_320k, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11070",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11069,
+      "date": "2026-11-03 01:00:15",
+      "name": "bs_roformer_musdb_mp3_320k, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11069",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11068,
+      "date": "2026-11-03 00:59:44",
+      "name": "bs_roformer_musdb_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11068",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11067,
+      "date": "2026-11-03 00:25:29",
+      "name": "small_v3_e2000_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11067",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11066,
+      "date": "2026-11-03 00:10:37",
+      "name": "melband_kim_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11066",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11065,
+      "date": "2026-11-03 00:04:47",
+      "name": "htdemucs_ft_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11065",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11064,
+      "date": "2026-11-02 23:55:42",
+      "name": "htdemucs_ft_mp3, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11064",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11063,
+      "date": "2026-11-02 23:43:41",
+      "name": "htdemucs_mp3, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11063",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11062,
+      "date": "2026-11-02 23:43:00",
+      "name": "htdemucs_flac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11062",
+      "decision": "existing_family",
+      "reason": "Codec or baseline experiment. Checkpoint identity or inference parameters insufficient for attribution."
+    },
+    {
+      "id": 11061,
+      "date": "2026-11-02 23:40:48",
+      "name": "htdemucs_aac, ak",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11061",
+      "decision": "failed",
+      "reason": "Processing failed on MVSep."
+    },
+    {
+      "id": 11058,
+      "date": "2026-11-02 07:17:46",
+      "name": "test1102",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11058",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11057,
+      "date": "2026-11-02 05:47:36",
+      "name": "tf-frazer-ft-quality-o2-norm-tta",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11057",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11054,
+      "date": "2026-11-02 02:23:25",
+      "name": "test_speech_1102",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11054",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11053,
+      "date": "2026-11-01 20:28:33",
+      "name": "Samurai Ultimate Dub by OnAdd Production",
+      "suite": "Synth",
+      "source": "https://mvsep.com/quality_checker/entry/11053",
+      "decision": "ensemble",
+      "reason": "Combination or pipeline, no result attributed to an individual checkpoint."
+    },
+    {
+      "id": 11043,
+      "date": "2026-10-31 06:08:47",
+      "name": "8295 npu",
+      "suite": "Multi",
+      "source": "https://mvsep.com/quality_checker/entry/11043",
+      "decision": "ambiguous_identity",
+      "reason": "Insufficient information to map this submission to exact executable artifacts."
+    },
+    {
+      "id": 11042,
+      "date": "2026-10-30 20:19:28",
+      "name": "Mel-band roformer splatv5",
+      "suite": "Synth",
+      "source": "https://mvsep.com/quality_checker/entry/11042",
+      "decision": "unverified_weights",
+      "reason": "No verified matching public checkpoint and configuration in reviewed sources."
+    },
+    {
+      "id": 11038,
+      "date": "2026-10-30 03:43:57",
+      "name": "tf-frazer-from-mixture",
+      "suite": "Lead/Back Vocals",
+      "source": "https://mvsep.com/quality_checker/entry/11038",
+      "decision": "unverified_weights",
+      "reason": "Specific training variant or precursor. No matching public checkpoint verified."
+    },
+    {
+      "id": 11010,
+      "date": "2026-10-28 06:15:43",
+      "name": "test speech",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11010",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    },
+    {
+      "id": 11001,
+      "date": "2026-10-28 03:07:34",
+      "name": "test1028",
+      "suite": "DNR v3 Test",
+      "source": "https://mvsep.com/quality_checker/entry/11001",
+      "decision": "outside_scope",
+      "reason": "Dialogue/effects, restoration or bandwidth extension."
+    }
+  ]
+}
