@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "generated_at": "2026-10-27",
+  "generated_at": "2026-12-12",
   "baseline": false,
   "scope": {
     "execution": "local_only",
@@ -185,6 +185,11 @@
       "tiers": {
         "measured": "tier_1"
       }
+    },
+    "jotapemj-trombone-v1-2026-12-12": {
+      "source": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/README.md",
+      "fetched_at": "2026-12-12",
+      "sha256": "80b8bb161523ef02a50a2927fe1b5782290b1e7b26ff96949163413c245850db"
     }
   },
   "evidence_policy": {},
@@ -417,6 +422,12 @@
       "standardized": false,
       "source": "https://mvsep.com/quality_checker/entry/10837",
       "dataset": "https://mvsep.com/storage/public/multisong_dataset.zip"
+    },
+    "jotapemj-trombone-v1": {
+      "name": "Jotapemj trombone evaluation, 11 held-out songs (non-studio references)",
+      "version": 1,
+      "standardized": false,
+      "source": "https://huggingface.co/Jotapemj/bs-roformer-trombone/blob/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/README.md#evaluation"
     }
   },
   "models": [
@@ -7896,6 +7907,88 @@
         "https://docs.google.com/document/d/17fjNvJzj8ZGSer7c7OFe_CNfUKbAxEh_OBv94ZdRG5c/edit?usp=sharing",
         "https://mvsep.com/quality_checker/entry/10930"
       ]
+    },
+    {
+      "id": "jotapemj-trombone-v1",
+      "name": "BS-RoFormer Trombone (ViperX) v1",
+      "author": "Jotapemj",
+      "architecture": "bs_roformer",
+      "status": "specialist",
+      "tasks": [
+        "trombone"
+      ],
+      "availability": {
+        "state": "public_weights",
+        "license": "MIT",
+        "repository": "https://huggingface.co/Jotapemj/bs-roformer-trombone",
+        "revision": "b4e69ace31d85a9837cba1d20081d97d2d8dc8e6",
+        "artifacts": [
+          {
+            "name": "bs_roformer_trombone_viperx_v1.ckpt",
+            "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.ckpt",
+            "sha256": "cdd79dcf44f9ce4bfb6c7c56fb48b71fa72d6cc2a3689c7f3c1aceff392f197d"
+          },
+          {
+            "name": "bs_roformer_trombone_viperx_v1.yaml",
+            "url": "https://huggingface.co/Jotapemj/bs-roformer-trombone/resolve/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/bs_roformer_trombone_viperx_v1.yaml",
+            "sha256": "38804eab759bc8926fc02657b7cf7927d1546baeabf18cdcb4c8187fc33f7939"
+          }
+        ]
+      },
+      "backends": {
+        "audio_separator": {
+          "state": "validated",
+          "model_filename": "bs_roformer_trombone_viperx_v1.ckpt",
+          "validated": true,
+          "outputs": [
+            {
+              "runtime_key": "trombone",
+              "capability": "trombone",
+              "label": "Trombone"
+            },
+            {
+              "runtime_key": "other",
+              "capability": "other",
+              "label": "Other"
+            }
+          ],
+          "artifact_names": [
+            "bs_roformer_trombone_viperx_v1.ckpt",
+            "bs_roformer_trombone_viperx_v1.yaml"
+          ],
+          "smoke_validation": {
+            "schema": 1,
+            "kind": "exact_checkpoint_smoke",
+            "runtime": "python-audio-separator",
+            "runtime_revision": "86f6756f8f400769c11707c48a7a27e749131a6c",
+            "fixture": "public-vocal-ccby-v1",
+            "contract_sha256": "0d9ce2d8ae6f96f149d7bd3199c22319d8bf8b03213d7ebcfaa11a639b0de1d0",
+            "outputs": [
+              "other",
+              "trombone"
+            ],
+            "sample_rate": 44100,
+            "channels": 2,
+            "validated_at": "2026-12-12"
+          }
+        }
+      },
+      "benchmarks": [
+        {
+          "suite": "jotapemj-trombone-v1",
+          "stem": "trombone",
+          "values": {
+            "sdr_db": 9.44
+          },
+          "source": "https://huggingface.co/Jotapemj/bs-roformer-trombone/blob/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/README.md#evaluation",
+          "config": {}
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/Jotapemj/bs-roformer-trombone",
+        "https://huggingface.co/Jotapemj/bs-roformer-trombone/blob/b4e69ace31d85a9837cba1d20081d97d2d8dc8e6/README.md#evaluation",
+        "https://raw.githubusercontent.com/pymss-project/pymss/4a26427ba3388cc4b60448341f5d807abad28f48/pymss/resources/model_catalog.json"
+      ]
     }
   ],
   "recommendations": {
@@ -8321,8 +8414,13 @@
     },
     "trombone": {
       "policy": "ordinal-quality-v1",
-      "model": "mvsep-mega-single-trombone",
-      "alternatives": []
+      "model": "jotapemj-trombone-v1",
+      "alternatives": [
+        {
+          "model": "mvsep-mega-single-trombone",
+          "specialty": "single_stem_fallback"
+        }
+      ]
     },
     "trumpet": {
       "policy": "ordinal-quality-v1",
