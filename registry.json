@@ -8149,9 +8149,9 @@
       },
       "backends": {
         "audio_separator": {
-          "state": "compatible_unvalidated",
+          "state": "validated",
           "model_filename": "bs_roformer_trombone_viperx_v1.ckpt",
-          "validated": false,
+          "validated": true,
           "outputs": [
             {
               "runtime_key": "trombone",
@@ -8167,7 +8167,22 @@
           "artifact_names": [
             "bs_roformer_trombone_viperx_v1.ckpt",
             "bs_roformer_trombone_viperx_v1.yaml"
-          ]
+          ],
+          "smoke_validation": {
+            "schema": 1,
+            "kind": "exact_checkpoint_smoke",
+            "runtime": "python-audio-separator",
+            "runtime_revision": "86f6756f8f400769c11707c48a7a27e749131a6c",
+            "fixture": "public-vocal-ccby-v1",
+            "contract_sha256": "0d9ce2d8ae6f96f149d7bd3199c22319d8bf8b03213d7ebcfaa11a639b0de1d0",
+            "outputs": [
+              "other",
+              "trombone"
+            ],
+            "sample_rate": 44100,
+            "channels": 2,
+            "validated_at": "2026-12-12"
+          }
         }
       },
       "benchmarks": [

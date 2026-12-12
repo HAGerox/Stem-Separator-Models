@@ -5317,19 +5317,19 @@
           "model": "jotapemj-trombone-v1",
           "model_name": "BS-RoFormer Trombone (ViperX) v1",
           "specialty": "trombone_sections",
-          "ready": false,
+          "ready": true,
           "backends": [
             {
               "id": "audio_separator",
               "reference": "bs_roformer_trombone_viperx_v1.ckpt",
-              "state": "compatible_unvalidated",
-              "validated": false,
-              "smoke_validated": false,
+              "state": "validated",
+              "validated": true,
+              "smoke_validated": true,
               "installable": true,
               "install_mode": "artifacts",
-              "candidate": false,
-              "ready": false,
-              "stable": false,
+              "candidate": true,
+              "ready": true,
+              "stable": true,
               "outputs": [
                 {
                   "runtime_key": "trombone",
@@ -8074,8 +8074,8 @@
       },
       "backends": {
         "audio_separator": {
-          "state": "compatible_unvalidated",
-          "validated": false,
+          "state": "validated",
+          "validated": true,
           "model_filename": "bs_roformer_trombone_viperx_v1.ckpt",
           "artifact_names": [
             "bs_roformer_trombone_viperx_v1.ckpt",
